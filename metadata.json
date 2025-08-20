@@ -1,0 +1,5 @@
+{
+  "name": "AI Portrait Studio",
+  "description": "A web application that uses AI to generate stunning, high-quality portrait art based on user prompts. Explore a gallery of unique, AI-created masterpieces.",
+  "requestFramePermissions": []
+}
